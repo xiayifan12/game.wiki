@@ -7,13 +7,8 @@ ResultMap:{“Status”:1or 0,”Like”:GameInfo[6],”Game”:GameInfo[6],”A
 ResultMap:{“Status”:1 or 0,”Game”:GameInfo,”About:”ArticleInfo[2]}<br>
 
 
-游戏搜索页面(game search)	<br>
-接口：/game<br>
-ResultMap:{“Status”:1 or 0,”Key”:{“Platform”:Context[],”Type”:Context[],”Net”:Context[],”
-Time”:Context[],”Language”:Context[]},”Game”:GameInfo[]}<br>
-
 游戏搜索页面(game search)<br>	
-接口：/game?Platform={}&Type={}&Net={}&Time={}&Language={}<br>
+接口：/game?Platform={}&Type={}&Net={}&Time={}&Language={}&page={}<br>
 备注：筛选项<br>
 ResultMap:{“Status”:1 or 0,”Key”:{“Platform”:Context[],”Type”:Context[],”Net”:Context[],”
 Time”:Context[],”Language”:Context[]},”Game”:GameInfo[]}<br>
